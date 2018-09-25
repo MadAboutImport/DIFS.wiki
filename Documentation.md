@@ -1,8 +1,6 @@
 
-* This content has been superceeded by the PDF in the repository
+#  This content has been superceeded by the PDF in the repository
 
-
-**
 
 1 Getting Started
 =================
