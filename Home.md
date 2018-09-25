@@ -24,4 +24,6 @@ Can I control versioning of imported items - Yes
 
 Can I schedule / automate DIFS - Yes
 
-Can I load an Excel spreadsheet into a SharePoint list - Yes, there is an example of this in the documentation.
+Can I load rows from an Excel spreadsheet into a SharePoint list - Yes
+
+Is DIFS a extract-transform-load-tool (ETL) tool for SharePoint - Yes
