@@ -25,5 +25,3 @@ Can I control versioning of imported items - Yes
 Can I schedule / automate DIFS - Yes
 
 Can I load an Excel spreadsheet into a SharePoint list - Yes, there is an example of this in the documentation.
-
-Used DIFS? Worked Great?   [Used DIFS](https://github.com/MadAboutImport/DIFS/wiki/Have-you-used-DIFS-%3F) 
